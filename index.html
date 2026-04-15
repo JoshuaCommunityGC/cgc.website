@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Golf Club — Golf for the People</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="nav" aria-label="Main navigation">
+
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark" aria-hidden="true">
+      <!-- Flag / golf icon -->
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M4 13.5V2.5l9 3.25L4 9" stroke="#fff" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <span class="nav-logo-name">CGC</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">Club</a></li>
+    <li><a href="#">Membership</a></li>
+    <li><a href="#">Tee Times</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="nav-icon-btn" aria-label="View schedule">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <rect x="1.5" y="3" width="13" height="11.5" rx="2" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M1.5 7h13M5 1.5v3M11 1.5v3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <a href="#" class="btn btn-green btn-sm btn-pill">Book Now</a>
+  </div>
+
+</nav>
+
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" aria-label="Hero — Golf for the People">
+
+  <!-- Background photo (swap gradient for real image in production) -->
+  <div class="hero-photo" role="img" aria-label="Golfers on a lush fairway at golden hour"></div>
+  <div class="hero-overlay"></div>
+
+  <!-- ── Floating tee-time card ── -->
+  <div class="hero-card" role="complementary" aria-label="Upcoming tee times">
+
+    <div class="hero-card-location">
+      <svg width="12" height="14" viewBox="0 0 12 14" fill="none">
+        <path d="M6 1C3.79 1 2 2.79 2 5c0 3.31 4 8 4 8s4-4.69 4-8c0-2.21-1.79-4-4-4z"
+              stroke="currentColor" stroke-width="1.3"/>
+        <circle cx="6" cy="5" r="1.5" stroke="currentColor" stroke-width="1.3"/>
+      </svg>
+      <div>
+        Community Golf Club<br>
+        <span style="opacity:.7">Springfield, IL</span>
+      </div>
+    </div>
+
+    <!-- Saturday -->
+    <div class="tee-row">
+      <div class="tee-row-header">
+        <span class="tee-day">Saturday</span>
+        <span class="tee-level">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <circle cx="6" cy="4" r="2" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M1.5 11c0-2.49 2.01-4.5 4.5-4.5s4.5 2.01 4.5 4.5"
+                  stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          Beginners
+        </span>
+      </div>
+      <div class="tee-times">
+        <div class="tee-time-block">
+          <span class="tee-label">Start</span>
+          <span class="tee-value">08:00 AM</span>
+        </div>
+        <div class="tee-duration">4h</div>
+        <div class="tee-time-block">
+          <span class="tee-label">End</span>
+          <span class="tee-value">12:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tee-divider"></div>
+
+    <!-- Sunday -->
+    <div class="tee-row">
+      <div class="tee-row-header">
+        <span class="tee-day">Sunday</span>
+        <span class="tee-level">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <circle cx="6" cy="4" r="2" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M1.5 11c0-2.49 2.01-4.5 4.5-4.5s4.5 2.01 4.5 4.5"
+                  stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          Advanced
+        </span>
+      </div>
+      <div class="tee-times">
+        <div class="tee-time-block">
+          <span class="tee-label">Start</span>
+          <span class="tee-value">08:00 AM</span>
+        </div>
+        <div class="tee-duration">7h</div>
+        <div class="tee-time-block">
+          <span class="tee-label">End</span>
+          <span class="tee-value">03:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /hero-card -->
+
+  <!-- ── Hero text ── -->
+  <div class="hero-body">
+    <div class="hero-text">
+
+      <div class="hero-badge">Golf for the People</div>
+
+      <h1 class="hero-headline">
+        Take Your Golf<br>
+        Game to the<br>
+        Next Level.
+      </h1>
+
+      <p class="hero-subtext">
+        Experience the ultimate golfing journey — world-class facilities,
+        expert coaching, and a welcoming community for every level of player.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn btn-secondary-white btn-md btn-pill">
+          Membership
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M2 8L8 2M8 2H3.5M8 2v4.5" stroke="currentColor"
+                    stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+        <a href="#" class="btn btn-green btn-md btn-pill">
+          Book Tee Time
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M2 8L8 2M8 2H3.5M8 2v4.5" stroke="currentColor"
+                    stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Social proof -->
+      <div class="hero-proof">
+        <div class="avatar-stack" aria-label="Member avatars">
+          <div class="avatar avatar-g">JD</div>
+          <div class="avatar avatar-s">MK</div>
+          <div class="avatar avatar-n">SR</div>
+        </div>
+        <div class="proof-text">
+          <span class="proof-count">2k+ Members</span>
+          <span class="proof-sub">Enjoy our facilities</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section><!-- /hero -->
+
+
+<!-- ============================================================
+     STORY / ABOUT
+     ============================================================ -->
+<section class="story-section" aria-label="Our story">
+  <div class="section-wrap">
+
+    <!-- Tabs -->
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true">Our Story</button>
+      <button class="tab-btn" role="tab" aria-selected="false">Facilities</button>
+      <button class="tab-btn" role="tab" aria-selected="false">Find a Partner</button>
+    </div>
+
+    <!-- Section header: headline + body text -->
+    <div class="story-header">
+      <h2 class="section-headline">
+        Connecting You with<br>the True Spirit of Golf
+      </h2>
+      <p class="section-body">
+        We are here to support your golfing journey, from beginner to pro.
+        Explore trusted resources, a vibrant community, and carefully curated
+        programs designed to enhance your game.
+      </p>
+    </div>
+
+    <!-- 2-column image grid -->
+    <div class="story-grid">
+
+      <!-- Left: tall image card -->
+      <div class="img-card">
+        <div class="img-card-photo" style="aspect-ratio: 3/4;">
+          <div class="img-card-photo-bg bg-fairway"></div>
+          <div class="img-card-overlay"></div>
+          <div class="img-card-content" style="position:absolute;bottom:0;left:0;right:0;">
+            <h3 class="img-card-title">Golf for Everyone</h3>
+            <p class="img-card-text">
+              From weekend hobbyists to aspiring pros — golf should be
+              accessible and enjoyable for all.
+            </p>
+            <a href="#" class="btn btn-white btn-sm btn-pill">
+              Get Started
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                  <path d="M2 8L8 2M8 2H3.5M8 2v4.5" stroke="#18375D"
+                        stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: photo + quote card stacked -->
+      <div class="story-right">
+
+        <div class="img-card" style="flex:1;">
+          <div class="img-card-photo" style="height:100%; min-height:220px;">
+            <div class="img-card-photo-bg bg-irons"></div>
+            <div class="img-card-overlay"></div>
+            <div class="link-chip">
+              cgc.com
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                <path d="M2 8L8 2M8 2H3.5M8 2v4.5" stroke="currentColor"
+                      stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-card">
+          <p class="quote-headline">
+            Join a supportive <mark>network</mark> of fellow golfers who
+            share your <mark>passion.</mark>
+          </p>
+          <a href="#" class="quote-link">Read more about CGC</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section><!-- /story -->
+
+
+<!-- ============================================================
+     FEATURES
+     ============================================================ -->
+<section class="features-section" aria-label="Club features">
+  <div class="section-wrap">
+
+    <div class="features-header">
+      <p class="overline">Our Features</p>
+      <h2 class="features-headline">
+        Everything You Need for a Great Round
+      </h2>
+      <p class="features-subtext">
+        Unlock your full potential on the course with tools, coaching,
+        and a community designed to elevate your performance.
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-photo">
+          <div class="feature-photo-bg bg-green-d"></div>
+          <div class="feature-photo-overlay"></div>
+          <span class="feature-badge">All Levels</span>
+        </div>
+        <div class="feature-body">
+          <h3 class="feature-title">Expert Coaching</h3>
+          <p class="feature-text">
+            PGA-certified instructors guide you from the basics through
+            to advanced shot-making.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-photo">
+          <div class="feature-photo-bg bg-blue-d"></div>
+          <div class="feature-photo-overlay"></div>
+          <span class="feature-badge">Members Only</span>
+        </div>
+        <div class="feature-body">
+          <h3 class="feature-title">Exclusive Community</h3>
+          <p class="feature-text">
+            Connect with passionate golfers, compete in club tournaments,
+            and share your journey.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-photo">
+          <div class="feature-photo-bg bg-tan"></div>
+          <div class="feature-photo-overlay"></div>
+          <span class="feature-badge">Pro Equipment</span>
+        </div>
+        <div class="feature-body">
+          <h3 class="feature-title">Premium Gear</h3>
+          <p class="feature-text">
+            Access top-tier clubs and our pro shop stocked with the
+            leading brands in the game.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section><!-- /features -->
+
+
+<!-- ============================================================
+     FACILITIES
+     ============================================================ -->
+<section class="facilities-section" aria-label="Facilities">
+  <div class="section-wrap">
+
+    <div class="facilities-header">
+      <h2 class="facilities-headline">
+        World Class <mark>Facilities</mark><br>
+        Designed for Every Golfer
+      </h2>
+      <a href="#" class="btn btn-secondary btn-sm btn-pill">View all facilities</a>
+    </div>
+
+    <div class="facilities-grid">
+
+      <!-- Large left card (spans 2 rows) -->
+      <div class="fac-card large">
+        <div class="fac-photo bg-fairway"></div>
+        <div class="fac-overlay"></div>
+        <span class="fac-label">Championship Course</span>
+      </div>
+
+      <!-- Top-right -->
+      <div class="fac-card">
+        <div class="fac-photo bg-blue-d"></div>
+        <div class="fac-overlay"></div>
+        <span class="fac-label">Golf Academy</span>
+      </div>
+
+      <!-- Bottom-right -->
+      <div class="fac-card">
+        <div class="fac-photo bg-morning"></div>
+        <div class="fac-overlay"></div>
+        <span class="fac-label">Driving Range</span>
+      </div>
+
+    </div>
+  </div>
+</section><!-- /facilities -->
+
+
+<!-- ============================================================
+     CTA BLOCK
+     ============================================================ -->
+<section class="cta-section" aria-label="Join CGC">
+  <div class="section-wrap">
+
+    <div class="cta-block">
+      <div class="cta-circle cta-circle-1" aria-hidden="true"></div>
+      <div class="cta-circle cta-circle-2" aria-hidden="true"></div>
+
+      <p class="cta-overline">Community Golf Club</p>
+      <h2 class="cta-headline">Golf for the People</h2>
+      <p class="cta-subtext">
+        Join a club that believes great golf is for everyone. Flexible
+        memberships, world-class facilities — no pretense.
+      </p>
+
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-green btn-md btn-pill">View Memberships</a>
+        <a href="#" class="btn btn-secondary-white btn-md btn-pill">Book a Tour</a>
+      </div>
+    </div>
+
+  </div>
+</section><!-- /cta -->
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" aria-label="Site footer">
+  <div class="footer-inner">
+
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div>
+        <a href="#" class="nav-logo" style="text-decoration:none;">
+          <div class="nav-logo-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M4 13.5V2.5l9 3.25L4 9" stroke="#fff" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="nav-logo-name">Community Golf Club</span>
+        </a>
+        <p class="footer-brand-desc">
+          Golf for the People. A welcoming club for every skill level,
+          every background, every golfer.
+        </p>
+      </div>
+
+      <!-- Club -->
+      <div>
+        <p class="footer-col-heading">Club</p>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Facilities</a></li>
+          <li><a href="#">Events</a></li>
+        </ul>
+      </div>
+
+      <!-- Membership -->
+      <div>
+        <p class="footer-col-heading">Membership</p>
+        <ul class="footer-links">
+          <li><a href="#">Starter</a></li>
+          <li><a href="#">All-Access</a></li>
+          <li><a href="#">Family</a></li>
+          <li><a href="#">Corporate</a></li>
+        </ul>
+      </div>
+
+      <!-- Connect -->
+      <div>
+        <p class="footer-col-heading">Connect</p>
+        <ul class="footer-links">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Book a Tour</a></li>
+          <li><a href="#">Pro Shop</a></li>
+          <li><a href="#">Tee Times</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-top -->
+
+    <div class="footer-rule"></div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Community Golf Club. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
